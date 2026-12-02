@@ -1,0 +1,171 @@
+{
+ "missing_astra": 2,
+ "missing_gemma": 0,
+ "G_rec": {
+  "신청요건": {
+   "recall": 0.9429,
+   "ci95": [
+    0.8852,
+    0.9866
+   ],
+   "astra_pos_marker1": 60,
+   "astra_pos_marker0": 6,
+   "missed_in_marker0": 1,
+   "gate": true,
+   "filter_recall": 0.9313,
+   "filter_recall_ci95": [
+    0.8715,
+    0.9778
+   ],
+   "missed_examples": [
+    "c1aebbc6fa14d5c5d097"
+   ]
+  },
+  "신고·제출의무": {
+   "recall": 0.5539,
+   "ci95": [
+    0.4661,
+    0.647
+   ],
+   "astra_pos_marker1": 79,
+   "astra_pos_marker0": 30,
+   "missed_in_marker0": 19,
+   "gate": false,
+   "filter_recall": 0.7812,
+   "filter_recall_ci95": [
+    0.7141,
+    0.8475
+   ],
+   "missed_examples": [
+    "d762d6c4bbba49ff05f1",
+    "2cb785b6895b6f39b793",
+    "71a8ecaccbbed869c06e",
+    "abc90ba716f80152202f",
+    "934de7460847cbe4bd30",
+    "360641b2fe4f5e721eb8",
+    "99d76551ecbcc3716054",
+    "c677a669f3a1bb471f60",
+    "96b5f4f039b42b97c392",
+    "39374ac7f2a994b0e6a5"
+   ]
+  }
+ },
+ "G_prec_all": {
+  "신청요건": {
+   "precision": 0.4321,
+   "ci95": [
+    0.3529,
+    0.5151
+   ],
+   "gemma_pos_units": 149,
+   "gate": false
+  },
+  "신고·제출의무": {
+   "precision": 0.5195,
+   "ci95": [
+    0.4315,
+    0.6063
+   ],
+   "gemma_pos_units": 114,
+   "gate": false
+  }
+ },
+ "G_prec": {
+  "신청요건": {
+   "precision": 0.4077,
+   "ci95": [
+    0.3083,
+    0.5112
+   ],
+   "n": {
+    "1": 60,
+    "0": 30
+   },
+   "gate": false,
+   "weights_valid": true
+  },
+  "신고·제출의무": {
+   "precision": 0.6378,
+   "ci95": [
+    0.5298,
+    0.7423
+   ],
+   "n": {
+    "1": 60,
+    "0": 30
+   },
+   "gate": false,
+   "weights_valid": true
+  }
+ },
+ "repeat": {
+  "n": 200,
+  "jaccard_mean": 0.9537,
+  "gate": true
+ },
+ "addressee_in_source": {
+  "rate": 0.9454,
+  "excluded_share": 0.0277,
+  "gate": false
+ },
+ "ops": {
+  "runs": 3173,
+  "err_rate": 0.0063,
+  "dedup_share": 0.3189,
+  "cut_share": 0.0,
+  "out_tokens_mean": 130.6,
+  "out_tokens_p50_p90_p99_max": [
+   117,
+   236,
+   337,
+   399
+  ],
+  "first_last_ts": [
+   "2026-11-04T19:17:18",
+   "2026-11-04T22:39:17"
+  ],
+  "norms_per_unit": 2.75
+ },
+ "type_counts": {
+  "기타": 2386,
+  "절차·기한": 1467,
+  "권한·처분": 1309,
+  "신청요건": 997,
+  "신고·제출의무": 853,
+  "의무": 803,
+  "금지": 287,
+  "지원·급부": 273,
+  "벌칙·제재": 224,
+  "권한위임": 142
+ },
+ "class_counts": {
+  "일반 수범자": 3955,
+  "국가행정기관": 2010,
+  "지방자치단체": 1154,
+  "해당없음": 856,
+  "합의제 기구": 343,
+  "공공기관": 252,
+  "지정 단체": 171
+ },
+ "cuj3_cross": {
+  "units": 2437,
+  "det_pos": 8,
+  "gemma_pos": 52,
+  "both": 8,
+  "agreement_on_either": 0.1538,
+  "kappa": 0.2625
+ },
+ "disagree_share_in_sample": 0.2904,
+ "power": {
+  "신청요건": {
+   "rate_marker1": 0.485,
+   "rate_marker0": 0.0773,
+   "expected_pos_in_G_rec": 143.4
+  },
+  "신고·제출의무": {
+   "rate_marker1": 0.4594,
+   "rate_marker0": 0.0453,
+   "expected_pos_in_G_rec": 119.1
+  }
+ }
+}
